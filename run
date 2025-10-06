@@ -1,0 +1,11 @@
+Run API:
+
+uvicorn api:app --reload
+
+
+requirements.txt for Assistant:
+
+fastapi
+uvicorn
+langchain
+openai
